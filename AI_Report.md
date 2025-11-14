@@ -75,11 +75,11 @@ The app is a simplified streaming dashboard built with:
   3. Configure any required environment variables (if using a key-based API).
   4. Trigger a production build and verify that `/`, `/movie/[id]`, and `/search` all work as expected.
 
-Please fill in the final URLs before submission:
+
+
+
 
 - **GitHub Repository:** _https://github.com/your-username/your-repo-name_
-- **Vercel Deployment:** _https://your-project-name.vercel.app_
+- **Vercel Deployment:** https://storybit-phi.vercel.app/
 
----
 
-Please keep this file up to date if additional AI assistance is used later in the project.
